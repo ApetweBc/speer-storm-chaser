@@ -18,7 +18,10 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.cobbycobb.speer-storm-chaser",
-      "appleTeamId": "RJUG8GJ87U"
+      "appleTeamId": "RJUG8GJ87U",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow Storm Chaser to use your location so it can show weather for where you are and tag storm reports."
+      }
     },
     "name": "Storm Chaser",
     "orientation": "portrait",
