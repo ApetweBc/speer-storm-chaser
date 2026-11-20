@@ -1,22 +1,23 @@
 # Storm Chaser — Speer Technologies Mobile Assessment
 
-**Candidate:** Francis Antobre
+**Candidate:** Francis Cobby
 **Assessment:** Mobile — React Native (Senior React Native Developer)
 **Stack:** React Native + Expo (SDK 58) + TypeScript
 
 A storm-documentation app: it shows the current weather for the device's
-location and lets the user photograph storms and save them — with full
+location and lets the user photograph storms and save them — with fullπ
 metadata — locally on the device.
 
 ## Features
 
 ### Required
+
 - **Weather view** — current conditions for the device's current location
   from the [Open-Meteo API](https://open-meteo.com) (free, no API key):
   temperature, feels-like, wind speed, precipitation, humidity, and a
   plain-language condition label. A **"Weather not found"** view with retry
   is shown when data cannot be retrieved, and a dedicated view explains a
-  denied location permission.
+  denied location permission.`
 - **Storm documentation** — capture a photo with the device camera, then
   save it with metadata: weather conditions observed, location coordinates
   (captured automatically), date/time, notes, and a storm
@@ -29,7 +30,8 @@ metadata — locally on the device.
   Map) plus a stack for camera capture, the documentation form, and report
   detail.
 
-### Senior-level additions
+### Advanced Feautures
+
 - **Forecast integration** — 7-day forecast (Open-Meteo daily) on the
   weather tab.
 - **Map of storm locations** — every documented storm pinned on a map;
@@ -104,6 +106,3 @@ add/read/remove round-trip against the AsyncStorage jest mock.
 - **Graceful degradation everywhere** — denied permissions, offline,
   missing native modules, and corrupt storage each land on a designed
   state instead of a crash.
-
-See `AI_DISCLOSURE.md` for the AI-tools disclosure and `TIMELOG.md` for the
-time log.
