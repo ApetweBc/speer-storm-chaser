@@ -1,4 +1,5 @@
 import { router } from 'expo-router';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import {
   Pressable,
   RefreshControl,
@@ -79,9 +80,8 @@ export default function WeatherScreen() {
         onPress={() => router.push('/camera')}
         style={[styles.cta, { backgroundColor: colors.accent }]}
       >
-        <Text style={[styles.ctaText, { color: colors.onAccent }]}>
-          Document a storm
-        </Text>
+        <MaterialCommunityIcons name="camera-plus" size={20} color={colors.onAccent} />
+        <Text style={[styles.ctaText, { color: colors.onAccent }]}>Document a storm</Text>
       </Pressable>
       <ForecastList daily={report.daily} />
     </ScrollView>
@@ -94,7 +94,10 @@ const styles = StyleSheet.create({
   cta: {
     borderRadius: 12,
     paddingVertical: 14,
+    flexDirection: 'row',
+    gap: 8,
     alignItems: 'center',
+    justifyContent: 'center',
   },
   ctaText: { fontSize: 16, fontWeight: '700' },
 });

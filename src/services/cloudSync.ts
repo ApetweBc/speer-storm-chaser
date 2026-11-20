@@ -1,14 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-
 import type { StormReport } from '../models/types';
 
 /**
- * Cloud sync — INTEGRATION POINT ONLY.
- *
- * The assessment brief asks for cloud-integration *code* without real
- * endpoints or credentials. This module defines the sync contract and a
- * local pending-queue; `uploadReport` intentionally stops at the boundary
- * where a real backend (e.g. a REST API or Firebase) would be called.
  *
  * To go live later:
  *  1. Point `SYNC_ENDPOINT` at the real API.

@@ -1,1 +1,51 @@
-{"expo":{"android":{"adaptiveIcon":{"backgroundColor":"#0B3D66","backgroundImage":"./assets/android-icon-background.png","foregroundImage":"./assets/android-icon-foreground.png","monochromeImage":"./assets/android-icon-monochrome.png"},"predictiveBackGestureEnabled":false},"icon":"./assets/icon.png","ios":{"supportsTablet":true},"name":"Storm Chaser","orientation":"portrait","plugins":["expo-router",["expo-location",{"locationWhenInUsePermission":"Allow Storm Chaser to use your location so it can show weather for where you are and tag storm reports."}],["expo-camera",{"cameraPermission":"Allow Storm Chaser to use your camera so you can photograph storms you document.","recordAudioAndroid":false}]],"scheme":"stormchaser","slug":"speer-storm-chaser","userInterfaceStyle":"automatic","version":"1.0.0","web":{"favicon":"./assets/favicon.png"}}}
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3D66",
+        "backgroundImage": "./assets/android-icon-background copy.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "name": "Storm Chaser",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Storm Chaser to use your location so it can show weather for where you are and tag storm reports."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Storm Chaser to use your camera so you can photograph storms you document.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B3D66",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "scheme": "stormchaser",
+    "slug": "speer-storm-chaser",
+    "userInterfaceStyle": "automatic",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

@@ -1,7 +1,8 @@
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { router } from 'expo-router';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { EmptyState } from '../components/EmptyState';
 import { useTheme } from '../theme/ThemeContext';
@@ -60,7 +61,7 @@ export default function CameraScreen() {
           }
           style={[styles.sideButton, { backgroundColor: colors.surface }]}
         >
-          <Text style={[styles.sideText, { color: colors.text }]}>Flip</Text>
+          <MaterialCommunityIcons name="camera-flip" size={22} color={colors.text} />
         </Pressable>
         <Pressable
           onPress={() => void capture()}
@@ -102,5 +103,4 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  sideText: { fontSize: 14, fontWeight: '600' },
 });

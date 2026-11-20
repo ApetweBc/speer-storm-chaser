@@ -1,6 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useCallback } from 'react';
-import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, StyleSheet, View } from 'react-native';
 
 import { EmptyState } from '../../components/EmptyState';
 import { StormCard } from '../../components/StormCard';
@@ -50,7 +51,7 @@ export default function StormsScreen() {
         onPress={() => router.push('/camera')}
         style={[styles.fab, { backgroundColor: colors.accent }]}
       >
-        <Text style={[styles.fabText, { color: colors.onAccent }]}>+</Text>
+        <MaterialCommunityIcons name="camera-plus" size={26} color={colors.onAccent} />
       </Pressable>
     </View>
   );
@@ -70,5 +71,4 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     elevation: 4,
   },
-  fabText: { fontSize: 30, fontWeight: '600', lineHeight: 34 },
 });

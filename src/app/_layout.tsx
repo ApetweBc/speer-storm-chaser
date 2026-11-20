@@ -1,5 +1,6 @@
 import { Stack } from 'expo-router';
-import { Pressable, Text } from 'react-native';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { Pressable } from 'react-native';
 
 import { ThemeProvider, useTheme } from '../theme/ThemeContext';
 
@@ -8,9 +9,12 @@ export function ThemeToggle() {
   const { colors, scheme, toggleTheme } = useTheme();
   return (
     <Pressable onPress={toggleTheme} hitSlop={8}>
-      <Text style={{ color: colors.accent, fontSize: 14, fontWeight: '600' }}>
-        {scheme === 'dark' ? 'Light' : 'Dark'}
-      </Text>
+      <MaterialCommunityIcons
+        name={scheme === 'dark' ? 'weather-sunny' : 'weather-night'}
+        size={22}
+        color={colors.accent}
+        accessibilityLabel={`Switch to ${scheme === 'dark' ? 'light' : 'dark'} mode`}
+      />
     </Pressable>
   );
 }
