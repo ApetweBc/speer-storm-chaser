@@ -2,7 +2,7 @@
   "expo": {
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#0B3D66",
+        "backgroundColor": "#ffffff",
         "backgroundImage": "./assets/android-icon-background copy.png",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -15,6 +15,7 @@
       ]
     },
     "icon": "./assets/icon.png",
+
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.cobbycobb.speer-storm-chaser",
@@ -43,7 +44,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#0B3D66",
+          "backgroundColor": "#E67342",
           "image": "./assets/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain"
