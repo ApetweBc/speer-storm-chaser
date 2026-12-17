@@ -1,7 +1,5 @@
-# Storm Chaser — Speer Technologies Mobile Assessment
+# Storm Chaser
 
-**Candidate:** Francis Cobby
-**Assessment:** Mobile — React Native (Senior React Native Developer)
 **Stack:** React Native + Expo (SDK 58) + TypeScript
 
 A storm-documentation app: it shows the current weather for the device's
